@@ -29,3 +29,24 @@ gap_pred = reg.predict(X_test)
 final_pred = gap_pred.copy()
 final_pred[metal_pred] = 0
 print("Two stage MAE:", mean_absolute_error(y_test, final_pred))
+
+results = pd.DataFrame({
+    "true": y_test,
+    "predicted": final_pred
+})
+
+results["absolute_error"] = abs(
+    results["true"] - results["predicted"]
+)
+
+results["range"] = pd.cut(
+    results["true"],
+    bins=[-0.001, 0, 1, 3, 5, 6, float("inf")],
+    labels=["0 eV", "0-1 eV", "1-3 eV",
+            "3-5 eV", "5-6 eV", ">6 eV"]
+)
+
+print(
+    results.groupby("range", observed=True)["absolute_error"]
+    .agg(["count", "mean"])
+)
