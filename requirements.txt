@@ -11,6 +11,7 @@ contourpy==1.4.0
 cycler==0.12.1
 deltalake==1.5.1
 Deprecated==3.0.1
+dnspython==2.9.2
 emmet-core==0.88.3
 fonttools==4.69.1
 idna==3.22
@@ -22,6 +23,7 @@ kiwisolver==1.5.1
 latexcodec==3.0.1
 lxml==6.2.1
 markdown-it-py==4.3.0
+matminer==0.10.1
 matplotlib==3.11.2
 mdurl==0.1.2
 monty==2026.10.21
@@ -34,7 +36,7 @@ numpy==2.5.5
 orjson==3.13.0
 packaging==26.4
 palettable==3.3.3
-pandas==3.1.2
+pandas==2.3.3
 pillow==13.0.0
 plotly==7.2.0
 PubChemPy==1.0.5
@@ -48,9 +50,11 @@ pylatexenc==2.11
 pymatgen==2026.10.24
 pymatgen-core==2026.12.15
 pymatgen-io-validation==0.1.4
+pymongo==4.20.3
 pyparsing==3.3.3
 python-dateutil==4.0.0
 python-dotenv==1.2.4
+pytz==2026.6
 PyYAML==6.0.5
 requests==2.34.2
 rich==15.0.0
