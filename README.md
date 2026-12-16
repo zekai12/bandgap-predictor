@@ -41,6 +41,16 @@ Key findings:
 
 The most important feature was the melting point of the most common element in the formula. This is not causal: it acts as a proxy for having a non metal anion such as O, F, N or Cl, which usually means an ionic compound with a large gap. The second was the average number of d electrons, which flags transition metals.
 
+## Comparison with published benchmarks
+
+| Benchmark (Matbench v0.1) | Input | Data | Best MAE (eV) |
+|:--|:--|:--|:--|
+| mp_gap | Crystal structure | 106,113 DFT gaps | 0.156 |
+| expt_gap | Formula only | 4,604 experimental gaps | 0.287 |
+| This project | Formula only | 32,553 stable DFT gaps | 0.29 |
+
+Structure based models do better because they can tell polymorphs apart, which a formula cannot. These numbers are not directly comparable: this project uses only stable materials and a single 80/20 split, while Matbench uses all materials and 5 fold cross validation. Source: matbench.materialsproject.org
+
 ## Limitations
 
 1. Labels are DFT (PBE) band gaps, which underestimate experimental gaps. For example silicon is 0.61 eV in PBE versus 1.12 eV in experiment.
